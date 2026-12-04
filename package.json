@@ -2,6 +2,7 @@
   "name": "@plurimath/plurimath",
   "version": "0.2.2",
   "description": "Convert mathematical formulas between formats (MathML, OMMX, LatexMath, AsciiMath).",
+  "deprecated": "0.2.x is the Opal build of the Ruby engine and is no longer released; the package is now the native TypeScript port (1.x) at https://github.com/plurimath/plurimath-ts",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",

@@ -1,5 +1,14 @@
 # Plurimath-JS
 
+> **Deprecated.** This repository built the 0.2.x line of the
+> `@plurimath/plurimath` npm package — the Opal compilation of the Ruby
+> engine. The package is now the native TypeScript port, published as 1.x
+> from [plurimath/plurimath-ts](https://github.com/plurimath/plurimath-ts).
+> This repository is no longer released, and the Opal build is not kept in
+> step with the Ruby engine; the number formatter's authority profiles,
+> hanging-digit grouping and CLDR grouping config (plurimath#664) land in
+> the TypeScript port, whose data derives from the Ruby engine's export.
+
 A JavaScript converter of mathematical formulas
 
 ## Demo
