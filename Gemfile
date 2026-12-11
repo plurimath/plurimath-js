@@ -7,7 +7,7 @@ gem 'ruby-ll', path: 'vendor/ruby-ll'
 gem 'htmlentities', path: 'vendor/htmlentities'
 gem 'opal', path: 'vendor/opal'
 gem 'moxml', '~> 0.6'
-gem 'lutaml-model', '~> 0.8.0'
+gem "lutaml", "~> 0.12.0"
 gem 'mml', path: 'vendor/mml'
 gem 'omml', path: 'vendor/omml'
 gem 'unitsml', path: 'vendor/unitsml'
